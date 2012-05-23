@@ -14,15 +14,11 @@
 
 === 包的功能 ===
 
-# package com.oldratlee.io.core
-
+# package com.oldratlee.io.core \\
 核心接口
-# package com.oldratlee.io.core.filter
-
+# package com.oldratlee.io.core.filter \\
 实现的Filter功能的类
-# package com.oldratlee.io.utils
-
+# package com.oldratlee.io.utils \\
 工具类
-# package com.oldratlee.io.demo
-
+# package com.oldratlee.io.demo \\
 Demo示例的Main类
