@@ -11,7 +11,7 @@
 
 === 关键接口的调用序列图 ===
 
-{{InvocationSequenceDiagram.jpg|调用序列}}
+{{invocation-sequence.jpg|调用序列}}
 
 === 包的功能 ===
 
