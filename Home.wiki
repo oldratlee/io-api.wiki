@@ -1,9 +1,10 @@
 
 === 说明 ===
 
-博客[[http://www.jroller.com/rickard/entry/a_generic_input_output_api|A generic input/output API in Java]]的demo代码。
+博客[[http://www.jroller.com/rickard/entry/a_generic_input_output_api|A generic input/output API in Java]]的给出IO API的实现Demo代码。
 
-这篇博文的译文见[[http://www.oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html|Java的通用I/O API]]。
+这篇博文的译文见我的博文[[http://www.oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html|Java的通用I/O API]]。
+设计分析见我的博文[[http://www.oldratlee.com/493/tech/java/java-api-design-exercise.html|通用Java I/O API设计练习总结]]。
 
 === 关键接口的依赖关系图 ===
 
