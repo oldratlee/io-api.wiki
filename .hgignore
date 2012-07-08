@@ -1,0 +1,26 @@
+syntax: glob
+
+*.o
+*.lo
+*.la
+*.al
+.libs
+*.so
+*.a
+*.pyc
+*.pyo
+*.class
+*.iml
+.project
+.classpath
+.settings
+.idea
+target
+.springBeans
+.bak
+.lock
+
+
+syntax: regexp
+
+.*\.so.[0-9]*
