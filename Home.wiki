@@ -13,6 +13,13 @@
 
 {{invocation-sequence.jpg|调用序列}}
 
+图中一些约定：
+
+* 红色的方框：创建对象、清理资源 
+* 蓝色的方法：核心接口上的方法 
+* 红色的方法：IO的操作所有的方法 
+
+
 === 包的功能 ===
 
 # package com.oldratlee.io.core \\
