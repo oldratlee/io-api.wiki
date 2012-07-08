@@ -11,14 +11,16 @@ syntax: glob
 *.pyo
 *.class
 *.iml
+*.bak
+*.lock
+*.log
+
 .project
 .classpath
 .settings
 .idea
 target
 .springBeans
-.bak
-.lock
 
 
 syntax: regexp
