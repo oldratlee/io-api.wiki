@@ -1,16 +1,17 @@
 
-=== 说明 ===
-
 博客[[http://www.jroller.com/rickard/entry/a_generic_input_output_api|A generic input/output API in Java]]的给出IO API的实现Demo代码。
 
-这篇博文的译文见我的博文[[http://www.oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html|Java的通用I/O API]]。
-设计分析见我的博文[[http://www.oldratlee.com/493/tech/java/java-api-design-exercise.html|通用Java I/O API设计练习总结]]。
+这篇博文的译文见我的博文[[http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html|Java的通用I/O API]]。
 
-=== 关键接口的依赖关系图 ===
+设计分析见我的博文[[http://oldratlee.com/493/tech/java/java-api-design-exercise.html|通用Java I/O API设计练习总结]]。
+
+在组内分享时的PPT[[ApiDesignSampleStudy.pptx|API设计实例分析]]
+
+== 关键接口的依赖关系图 ==
 
 {{interface-dependency.jpg|依赖关系}}
 
-=== 关键接口的调用序列图 ===
+== 关键接口的调用序列图 ==
 
 {{invocation-sequence.jpg|调用序列}}
 
@@ -21,7 +22,7 @@
 * 红色的方法：IO的操作所在的方法 
 
 
-=== 包的功能 ===
+== 包的功能 ==
 
 # package com.oldratlee.io.core \\
 核心接口
@@ -31,3 +32,12 @@
 工具类
 # package com.oldratlee.io.demo \\
 Demo示例的Main类
+
+== 可以进一步学习的资料 ==
+
+* How to Design a Good API and Why it Matters(by Joshua Bloch) [[How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf|本地下载]]\\
+http://lcsd05.cs.tamu.edu/slides/keynote.pdf
+* The Little Manual of API Design [[The-Little-Manual-of-API-Design.pdf|本地下载]]\\
+http://chaos.troll.no/~shausman/api-design/api-design.pdf
+* Practical API Design: Confessions of a Java Framework Architect http://www.amazon.com/Practical-API-Design-Confessions-Framework/dp/1430243171
+* Google Search http://www.google.com.hk/search?&q=api+design
