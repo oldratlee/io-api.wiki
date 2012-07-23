@@ -33,6 +33,8 @@
 # package com.oldratlee.io.demo \\
 Demo示例的Main类
 
+注： [[generic_io_uml.asta|UML图源文件]]，使用[[http://astah.net/editions/community|Astah Community]]绘制。
+
 == 可以进一步学习的资料 ==
 
 * How to Design a Good API and Why it Matters(by Joshua Bloch) 【[[How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf|本地下载]]】\\
