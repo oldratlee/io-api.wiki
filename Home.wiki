@@ -21,6 +21,7 @@
 * 蓝色的方法：核心接口上的方法 
 * 红色的方法：IO的操作所在的方法 
 
+注： [[generic_io_uml.asta|UML图源文件]]，使用[[http://astah.net/editions/community|Astah Community]]绘制。
 
 == 包的功能 ==
 
@@ -32,8 +33,6 @@
 工具类
 # package com.oldratlee.io.demo \\
 Demo示例的Main类
-
-注： [[generic_io_uml.asta|UML图源文件]]，使用[[http://astah.net/editions/community|Astah Community]]绘制。
 
 == 可以进一步学习的资料 ==
 
