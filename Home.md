@@ -40,11 +40,11 @@ Demo示例的Main类
 可以进一步学习的资料
 ------------------------------
 
-* How to Design a Good API and Why it Matters(by Joshua Bloch) 【[[本地下载|How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf]]】
+* How to Design a Good API and Why it Matters(by Joshua Bloch) 【[[本地下载|How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf]]】  
 <http://lcsd05.cs.tamu.edu/slides/keynote.pdf>
-* The Little Manual of API Design 【[[本地下载|The-Little-Manual-of-API-Design.pdf]]】
+* The Little Manual of API Design 【[[本地下载|The-Little-Manual-of-API-Design.pdf]]】  
 <http://chaos.troll.no/~shausman/api-design/api-design.pdf>
-* Practical API Design: Confessions of a Java Framework Architect
+* Practical API Design: Confessions of a Java Framework Architect  
 <http://www.amazon.com/Practical-API-Design-Confessions-Framework/dp/1430243171>
-* Google Search
+* Google Search  
 <http://www.google.com.hk/search?&q=api+design>
