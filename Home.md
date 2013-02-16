@@ -7,11 +7,13 @@
 
 在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
 
-== 关键接口的依赖关系图 ==
+关键接口的依赖关系图
+------------------------------
 
 [[interface-dependency.jpg|alt=依赖关系]]
 
-== 关键接口的调用序列图 ==
+关键接口的调用序列图
+------------------------------
 
 [[invocation-sequence.jpg|alt=调用序列]]
 
@@ -23,18 +25,20 @@
 
 注： [[UML图源文件|generic_io_uml.asta]]，使用[Astah Community](http://astah.net/editions/community)绘制。
 
-== 包的功能 ==
+包的功能
+------------------------------
 
-- package com.oldratlee.io.core
+- package com.oldratlee.io.core  
 核心接口
-- package com.oldratlee.io.core.filter
+- package com.oldratlee.io.core.filter  
 实现的Filter功能的类
-- package com.oldratlee.io.utils
+- package com.oldratlee.io.utils  
 工具类
-- package com.oldratlee.io.demo
+- package com.oldratlee.io.demo  
 Demo示例的Main类
 
-== 可以进一步学习的资料 ==
+可以进一步学习的资料
+------------------------------
 
 * How to Design a Good API and Why it Matters(by Joshua Bloch) 【[[本地下载|How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf]]】
 <http://lcsd05.cs.tamu.edu/slides/keynote.pdf>
