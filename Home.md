@@ -1,7 +1,5 @@
-
-博客[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)的给出IO API的实现Demo代码。
-
-这篇博文的译文见我的博文：[Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html)。
+博客[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)的给出IO API的实现Demo代码。  
+\# 这篇博文的译文见我的博文：[Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html)。
 
 设计分析见我的博文：[通用Java I/O API设计练习总结](http://oldratlee.com/493/tech/java/java-api-design-exercise.html)。
 
