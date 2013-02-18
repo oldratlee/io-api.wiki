@@ -21,7 +21,7 @@
 * 蓝色的方法：核心接口上的方法 
 * 红色的方法：IO的操作所在的方法 
 
-注： [[UML图源文件|generic_io_uml.asta]]，使用[Astah Community](http://astah.net/editions/community)绘制。
+注： [[UML图源文件|generic_io_uml.asta]]，使用[Astah](http://astah.net/download#community)绘制。
 
 包的功能
 ------------------------------
@@ -43,6 +43,7 @@ Demo示例的Main类
 * The Little Manual of API Design 【[[本地下载|The-Little-Manual-of-API-Design.pdf]]】  
 <http://chaos.troll.no/~shausman/api-design/api-design.pdf>
 * Practical API Design: Confessions of a Java Framework Architect  
-<http://www.amazon.com/Practical-API-Design-Confessions-Framework/dp/1430243171>
+<http://www.amazon.com/Practical-API-Design-Confessions-Framework/dp/1430243171>  
+这本书已经出了中文版 [软件框架设计的艺术](http://book.douban.com/subject/6003832/)
 * Google Search  
 <http://www.google.com.hk/search?&q=api+design>
