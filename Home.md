@@ -35,7 +35,7 @@
 - package com.oldratlee.io.demo  
 Demo示例的Main类
 
-可以进一步学习的资料
+可以进一步学习API设计的资料
 ------------------------------
 
 * How to Design a Good API and Why it Matters(by Joshua Bloch) 【[[本地下载|How-to-Design-a-Good-API-and-Why-it-Matters(by-Joshua-Bloch).pdf]]】  
