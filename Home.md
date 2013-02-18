@@ -44,6 +44,6 @@ Demo示例的Main类
 <http://chaos.troll.no/~shausman/api-design/api-design.pdf>
 * Practical API Design: Confessions of a Java Framework Architect  
 <http://www.amazon.com/Practical-API-Design-Confessions-Framework/dp/1430243171>  
-这本书已经出了中文版 [软件框架设计的艺术](http://book.douban.com/subject/6003832/)
+这本书已经出了中文版：[《软件框架设计的艺术》](http://book.douban.com/subject/6003832/)
 * Google Search  
 <http://www.google.com.hk/search?&q=api+design>
