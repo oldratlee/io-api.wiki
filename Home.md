@@ -1,39 +1,11 @@
-博文[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)中给出IO API的实现Demo代码。  
-\# 这篇博文的译文见我的博文：[Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html)。
+博文[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)(by Rickard Öberg)中给出了一个通用Java IO API设计，并且有API的Demo代码。更重要的一点是，这篇文章给出实现这个API设计本身的步骤和过程，这让API设计实现过程有了条理。文中示范了从 普通简单实现 整理成 正确分解、可以复用、可扩展的API设计 的过程。这个很值得理解和学习！ 
+PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，旁人看来多是妙手偶得的感觉，如果有些章可循真是一件好事。给出 _**减少艺术的艺术工作量**_的方法的人是大师。 
 
-API设计分析见我的博文：[通用Java I/O API设计练习总结](http://oldratlee.com/493/tech/java/java-api-design-exercise.html)。
+原文中只给出设计的发展思路、关键接口、典型的使用方式。没有实现细节，看起来可能比较费力。（细致的分解后的设计往往比较抽象，不容易快速理解。）我写了一篇简单的分析。
 
-在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
-
-关键接口的依赖关系图
-------------------------------
-
-[[interface-dependency.jpg|alt=依赖关系]]
-
-关键接口的调用序列图
-------------------------------
-
-[[invocation-sequence.jpg|alt=调用序列]]
-
-图中一些约定：
-
-* 红色的方框：创建对象、清理资源 操作
-* 蓝色的方法：核心接口上的方法 
-* 红色的方法：IO的操作所在的方法 
-
-注： [[UML图源文件|generic_io_uml.asta]]，使用[Astah](http://astah.net/download#community)绘制。
-
-包的功能
-------------------------------
-
-- package com.oldratlee.io.core  
-核心接口
-- package com.oldratlee.io.core.filter  
-实现的Filter功能的类
-- package com.oldratlee.io.utils  
-工具类
-- package com.oldratlee.io.demo  
-Demo示例的Main类
+- 这篇博文的译文 [[Java的通用I/O API|generic-io-api-in-java-and-api-design]]。
+- API设计分析[[用Java I/O API设计练习总结|java-api-design-exercise]]。  
+- 我在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
 
 可以进一步学习API设计的资料
 ------------------------------
