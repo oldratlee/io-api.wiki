@@ -1,7 +1,7 @@
+_转自 个人博客[【译】Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html) 和 自己在公司Blog[【译】Java的通用I/O API](http://code.alibabatech.com/blog/architecture_1477/generic-io-api-in-java-and-api-design.html)。_
+
 【译】Java的通用I/O API
 =========================
-
-_转自 个人博客[【译】Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html) 和 自己在公司Blog[【译】Java的通用I/O API](http://code.alibabatech.com/blog/architecture_1477/generic-io-api-in-java-and-api-design.html)。_
 
 原文：[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)(by Rickard Öberg)给出了一个通用Java IO API的设计。更重要的一点是，这篇文章给出实现这个API设计本身的步骤和过程，这让API设计实现过程有了条理。文中示范了从 普通简单实现 整理成 正确分解、可以复用、可扩展的API设计 的过程。这个很值得理解和学习！ 
 PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，旁人看来多是妙手偶得的感觉，如果有些章可循真是一件好事。给出 _**减少艺术的艺术工作量**_的方法的人是大师。 
@@ -50,7 +50,7 @@ PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，�
 1. 最后这个部分是接收数据，写数据。这个代码，我要批量读写，可以在第2第4部分修改，改成一次处理多行。 
 
 API
-==============
+---------------------------------------
 
 一旦明确上面划分的内容，剩下就只是为每个部分整理成一个接口，并保证在各种场景能方便使用。结果如下。 首先要有输入，即Input接口：
 
@@ -101,7 +101,7 @@ public interface Receiver<T, ReceiverThrowableType extends Throwable>
 这个简单的模式在发送方和接收方各有2个接口，并保持了以可伸缩、高性能和容错的方式传输数据的潜能。
 
 标准化I/O
-================
+---------------------------------------
 
 上文的API定义了数据发送和接收的契约，然后可以制定几个输入输出（I/O）的标准。比如：从文本文件中读取文本行后再写成文本文件。这个操作可以静态方法中，方便的重用。最后，拷贝文本文件可以写成：
 
@@ -114,7 +114,7 @@ Inputs.text( source ).transferTo( Outputs.text(destination) );
 一行代码处理了读文件、写文件、资源清理和其它零零碎碎的操作。真心的赞！transferTo方法会抛出IOException，要向用户显示Error可以catch这个异常。但实际处理这些Error往往是，关闭文件，把没有写成功的文件删除，而这些Input、Output已经处理好了。我们再也不需要关心文件读写的细节！
 
 拦截传输过程
-==============
+---------------------------------------
 
 上面处理了基本的I/O传输，我们常常还要做些其它的事。可能要计数一下传输了多少个数据，过滤一下数据，或者是每1000条数据做一下日志，又或者要看一下正在进行什么操作。既然输入输出已经分离，这些事变成在输入输出的协调代码中简单地插入一些逻辑。大部分协调代码有类似的功能，可以放到标准的工具方法中，更方便使用。
 
@@ -186,12 +186,12 @@ System.out.println("Nr of lines:"+counter.getCount())
 ```
 
 Usage in the Qi4j SPI
-==========================
+---------------------------------------
 
 【译者注，这一节说具体库Qi4j，略过】
 
 结论
-==========
+---------------------------------------
 
 软件开发时，从一个输入到另一个输出的数据和对象的搬移很常见，可能在中间还要做些转换。通常都是用一些零散代码（scratch）来完成这些事，结果是代码错误和使用不当的模式。通过引入通用I/O API，恰当封闭和隔离，这个任务可以可以更轻松地以伸缩、高性能、无错误的方式完成，并且还可以在在需要额外功能时修饰实现。
 
