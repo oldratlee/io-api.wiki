@@ -121,7 +121,8 @@ Inputs.text( source ).transferTo( Outputs.text(destination) );
 第一个标准修饰器是一个过滤器。实现时我用到了Specification。
 
 ```java
-public static <T,ReceiverThrowableType extends Throwable> Output<T, ReceiverThrowableType> filter( final Specification<T> specification, final Output<T, ReceiverThrowableType> output)
+public static <T,ReceiverThrowableType extends Throwable> 
+Output<T, ReceiverThrowableType> filter( final Specification<T> specification, final Output<T, ReceiverThrowableType> output)
 {
    ... create an Output that filters items based on the Specification<T> ...
 }
@@ -153,7 +154,8 @@ Inputs.text( source ).transferTo( Transforms.filter(new Specification<String>()
 第二个常见的操作是把数据从一个类型映射到另一个类型。就是处理要Input和Output的数据类型不同，要有方法把输入数据类型映射成输出的数据类型。下面例子的把String映射成JSONObject，操作方法会是这个样子： 
 
 ```java
-public static <From,To,ReceiverThrowableType extends Throwable> Output<From, ReceiverThrowableType> map( final Function<From,To> function, final Output<To, ReceiverThrowableType> output)
+public static <From,To,ReceiverThrowableType extends Throwable>
+Output<From, ReceiverThrowableType> map(final Function<From,To> function, final Output<To, ReceiverThrowableType> output)
 ```
 
 Function定义是： 
