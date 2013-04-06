@@ -4,7 +4,7 @@
 _转自 个人博客[【译】Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html) 和 自己在公司Blog[【译】Java的通用I/O API](http://code.alibabatech.com/blog/architecture_1477/generic-io-api-in-java-and-api-design.html)。_
 
 原文：[A generic input/output API in Java](http://www.jroller.com/rickard/entry/a_generic_input_output_api)(by Rickard Öberg)给出了一个通用Java IO API的设计。更重要的一点是，这篇文章给出实现这个API设计本身的步骤和过程，这让API设计实现过程有了条理。文中示范了从 普通简单实现 整理成 正确分解、可以复用、可扩展的API设计 的过程。这个很值得理解和学习！ 
-PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，旁人看来多是妙手偶得的感觉，如果有些章可循真是一件好事。给出_**减少艺术的艺术工作量**_的方法的人是大师。 
+PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，旁人看来多是妙手偶得的感觉，如果有些章可循真是一件好事。给出 _**减少艺术的艺术工作量**_的方法的人是大师。 
 
 --------------------------------------------------
 
