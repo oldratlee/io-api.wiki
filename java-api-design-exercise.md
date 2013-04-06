@@ -11,7 +11,7 @@ _转自 个人博客[通用Java I/O API设计练习总结](http://oldratlee.com/
 做为练习，实现这个API。示例放在了<https://github.com/oldratlee/io-api>【[代码zip包](https://github.com/oldratlee/io-api/archive/master.zip)】，可以下载后在IDE中查看 :)
 
 这里给出我的实现和说明，节省你一些理解的时间。   
-\# 在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
+\# 我在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
 
 一、实现展示
 ---------------------
@@ -100,3 +100,4 @@ Demo示例的Main类
 这本书已经出了中文版：[《软件框架设计的艺术》](http://book.douban.com/subject/6003832/)
 * Google Search  
 <http://www.google.com.hk/search?&q=api+design>
+* 我在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
