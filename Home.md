@@ -3,8 +3,8 @@ PS: 设计偏向是艺术，一个赏心悦目的设计，尤其是API设计，�
 
 原文中只给出设计的发展思路、关键接口、典型的使用方式。没有实现细节，看起来可能比较费力。（细致的分解后的设计往往比较抽象，不容易快速理解。）我写了一篇简单的分析。
 
-- 这篇博文的译文 [[Java的通用I/O API|generic-io-api-in-java-and-api-design]]。
-- API设计分析[[用Java I/O API设计练习总结|java-api-design-exercise]]。  
+- 翻译了这篇博文：[[【译】Java的通用I/O API|generic-io-api-in-java-and-api-design]]。
+- 简单地实现API并作了分析：[[用Java I/O API设计练习的分析和总结|java-api-design-exercise]]。  
 - 我在组内分享时的PPT：[[API设计实例分析|ApiDesignSampleStudy.pptx]]
 
 可以进一步学习API设计的资料
